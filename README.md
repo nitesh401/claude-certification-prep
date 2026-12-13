@@ -19,21 +19,6 @@ A single-page, 3D-styled guide to how I prepared for three Claude certifications
 
 Plain HTML, CSS and JavaScript. No build step and no framework. The hero uses [Three.js](https://threejs.org/) (r128, loaded from cdnjs). It falls back to a static background if WebGL is unavailable or reduced motion is on.
 
-## Run locally
-
-```bash
-git clone https://github.com/YOUR-USERNAME/claude-certification-prep.git
-cd claude-certification-prep
-python3 -m http.server 8000
-# open http://localhost:8000
-```
-
-## Deploy on GitHub Pages
-
-1. Push the files to the root of the `main` branch.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-4. Your site appears at the live URL above in a minute or two.
 
 ## Disclaimer
 
