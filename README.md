@@ -6,7 +6,7 @@ A single-page, 3D-styled guide to how I prepared for three Claude certifications
 - **CCDV-F** – Claude Certified Developer, Foundations
 - **CCAR-F** – Claude Certified Architect, Foundations
 
-**Live site:** https://YOUR-USERNAME.github.io/claude-certification-prep/
+**Live site:** https://nitesh401.github.io/claude-certification-prep/
 
 ## What's inside
 
