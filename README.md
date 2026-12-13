@@ -7,7 +7,6 @@ A single-page, 3D-styled guide to how I prepared for three Claude certifications
 - **CCAR-F** – Claude Certified Architect, Foundations
 
 **Live site:** https://nitesh401.github.io/claude-certification-prep/
-
 ## What's inside
 
 - Interactive domain map for each exam, with blueprint weights where the guide publishes them
