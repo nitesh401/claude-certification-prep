@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nitesh Rawal · Claude Certified ×3 · How I prepared</title>
+<meta name="description" content="How I prepared for the Claude certifications CCAO-F, CCDV-F and CCAR-F: domain maps, a 4-week plan, field notes, practice questions and official prep links.">
+<meta property="og:title" content="Claude Certified ×3 · How I prepared">
+<meta property="og:description" content="Domain maps, a 4-week plan, field notes and practice questions for CCAO-F, CCDV-F and CCAR-F.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="nav">
+  <a class="brand" href="#top"><i></i>Nitesh Rawal</a>
+  <nav><a href="#certs">Exams</a><a href="#plan">Plan</a><a href="#notes">Field notes</a><a href="#quiz">Quiz</a><a href="#res">Resources</a></nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <div class="hero-in">
+      <p class="chip"><span></span>Completed December 2026</p>
+      <h1>Claude Certified <em>×3</em></h1>
+      <p class="lead">CCAO-F, CCDV-F and CCAR-F. Here is the exact map, plan and practice I used, so you can get there faster.</p>
+      <div class="cta"><a class="btn pri" href="#certs">Explore the map</a><a class="btn" href="#quiz">Try the quiz</a></div>
+      <div class="stats">
+        <div><b data-n="3">0</b><span>certifications</span></div>
+        <div><b data-n="19">0</b><span>domains mapped</span></div>
+        <div><b data-n="18">0</b><span>practice questions</span></div>
+      </div>
+    </div>
+    <a class="scroll" href="#certs" aria-label="Scroll down">↓</a>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div id="marq"></div></div>
+
+  <section id="certs">
+    <p class="eyebrow">01 · The map</p>
+    <h2>Three exams, one way of thinking</h2>
+    <p class="sub">Pick an exam, then tap a domain. Bars show blueprint weight where the guide publishes one. Always confirm against the official exam guide.</p>
+    <div class="tabs" id="certTabs" role="tablist"></div>
+    <div class="explorer">
+      <div class="doms" id="doms"></div>
+      <div class="panel glass" id="panel"></div>
+    </div>
+  </section>
+
+  <section id="plan">
+    <p class="eyebrow">02 · The plan</p>
+    <h2>Four weeks, no panic</h2>
+    <div class="steps" id="steps"></div>
+    <h3>Five rules that decide close answers</h3>
+    <div class="rules" id="rules"></div>
+  </section>
+
+  <section id="notes">
+    <p class="eyebrow">03 · Field notes</p>
+    <h2>Architect cheat sheet</h2>
+    <p class="sub">The conventions you can't reason your way to on exam day. Written in my own words from public Claude documentation.</p>
+    <div class="notes" id="noteGrid"></div>
+  </section>
+
+  <section id="quiz">
+    <p class="eyebrow">04 · Practice</p>
+    <h2>Test yourself</h2>
+    <p class="sub">Eighteen original scenario questions. Some ask for two answers, like the real exams can.</p>
+    <div class="tabs" id="quizTabs"></div>
+    <div class="quiz glass" id="quizBox"></div>
+  </section>
+
+  <section id="res">
+    <p class="eyebrow">05 · Official resources</p>
+    <h2>Start here</h2>
+    <p class="sub">Partner Academy prep paths are for employees of Claude Partner Network organisations. Claude Academy courses are free for everyone. Exams updated on December 7, 2026.</p>
+    <div class="res" id="resGrid"></div>
+  </section>
+</main>
+
+<footer>
+  <p>Built by <b>Nitesh Rawal</b> · Java backend engineer, Hyderabad</p>
+  <p>Independent study notes. Not affiliated with or endorsed by Anthropic. Contains no real exam content.</p>
+</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
